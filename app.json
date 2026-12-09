@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "NUR",
+    "slug": "nur-islamic-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7F5EF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tumarca.nur"
+    },
+    "android": {
+      "package": "com.tumarca.nur"
+    }
+  }
+}
